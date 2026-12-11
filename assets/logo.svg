@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="EAGY for Antigravity">
+  <defs>
+    <linearGradient id="bg" x1="24" y1="24" x2="232" y2="232" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E3A8A"/>
+      <stop offset="100%" stop-color="#0F766E"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="64" y1="64" x2="192" y2="192" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+  </defs>
+  <!-- Outer badge with ~10% margin -->
+  <rect x="24" y="24" width="208" height="208" rx="44" fill="url(#bg)" stroke="#E2E8F0" stroke-width="6"/>
+  <!-- Shield contour (AgentShield) -->
+  <path d="M128 52 L184 74 V126 C184 162 160 190 128 204 C96 190 72 162 72 126 V74 Z" fill="#0F172A" fill-opacity="0.45" stroke="url(#accent)" stroke-width="8" stroke-linejoin="round"/>
+  <!-- Precision engineering loop / checkmark bolt -->
+  <path d="M98 128 L118 148 L160 102" fill="none" stroke="#FFFFFF" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Orbital nodes (Plan -> Test -> Verify -> Learn) -->
+  <circle cx="128" cy="52" r="7" fill="#38BDF8"/>
+  <circle cx="184" cy="126" r="7" fill="#34D399"/>
+  <circle cx="72" cy="126" r="7" fill="#34D399"/>
+</svg>

@@ -1,0 +1,28 @@
+{
+  "name": "antigravity-eagy",
+  "displayName": "EAGY for Antigravity — Engineering Harness",
+  "description": "Native Antigravity engineering harness inspired by affaan-m/ECC: plan-test-implement-review-verify workflow, 7 specialized subagents, 8 progressive skills, deterministic AgentShield lifecycle hooks, and per-project continuous learning & session memory.",
+  "version": "1.0.0",
+  "category": "development",
+  "keywords": [
+    "eagy",
+    "engineering-harness",
+    "tdd",
+    "code-review",
+    "security",
+    "agentshield",
+    "hooks",
+    "continuous-learning",
+    "instincts",
+    "memory"
+  ],
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "Shubham Vishwakarma"
+  },
+  "suggestedPrompts": [
+    "Plan and implement this feature using TDD and independent code + security review",
+    "Run an AgentShield security audit on this repository and my Antigravity config",
+    "Inspect my project instincts, save a session checkpoint, and evolve repeated patterns into a skill"
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "eagy-session-memory": {
+    "enabled": true,
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "python3 -I ./scripts/hook_session_start.py",
+        "timeout": 5
+      }
+    ]
+  },
+  "eagy-agentshield": {
+    "enabled": true,
+    "PreToolUse": [
+      {
+        "matcher": "run_command|write_file|edit_file|write_to_file|replace_file_content|multi_replace_file_content",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 -I ./scripts/hook_pre_tool_shield.py",
+            "timeout": 5
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "run_command|write_file|edit_file|write_to_file|replace_file_content|multi_replace_file_content",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 -I ./scripts/hook_post_tool.py",
+            "timeout": 5
+          }
+        ]
+      }
+    ]
+  },
+  "eagy-stop-verify": {
+    "enabled": true,
+    "Stop": [
+      {
+        "type": "command",
+        "command": "python3 -I ./scripts/hook_stop_verify.py",
+        "timeout": 5
+      }
+    ]
+  }
+}
